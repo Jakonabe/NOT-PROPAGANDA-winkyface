@@ -1,6 +1,6 @@
 
 
-Political Research
+Ex Nihilo Politicus
 
 
 
